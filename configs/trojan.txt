@@ -73,7 +73,6 @@ trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@85.237.207.141:443?security=tls&sn
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@88.218.92.205:443?security=tls&sni=0o3vr2n5k2.bpuk2026.top#%F0%9F%87%A6%F0%9F%87%B2AM-88.218.92.205-2468
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@91.99.169.165:8443?security=tls&sni=hkk-2-8hhh.ccc3cosmo.top#%F0%9F%87%A9%F0%9F%87%AADE-91.99.169.165-2475
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@eukhost.com:443?security=tls&sni=0o3vr2n5k2.bpuk2026.top#%F0%9F%8F%81RELAY-104.20.39.210-2464
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@t2w2t2w2.bpca2026.top:443?security=tls&sni=t2w2t2w2.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BCTW-61.223.79.251-2484
 trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@zhilegelian444.bpca2026.top:443?security=tls&sni=zhilegelian444.bpca2026.top#%F0%9F%87%B9%F0%9F%87%BCTW-61.224.77.42-2485
 trojan://9498f3a0-2992-11ee-a4c7-1239d0255272@fr.test3.net:443?security=tls&sni=zula.ir#%F0%9F%87%AB%F0%9F%87%B7FR-51.159.59.186-7310
 trojan://96983eb4-c8f1-316e-ab00-500014ed3d8b@official.seoulcitygovernment.com.ua:8443?security=tls#%F0%9F%87%B0%F0%9F%87%B7KR-221.155.18.236-3059
